@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>탐앤탐스 무인카페 기기 무료설치 안내</title>
+<meta name="description" content="탐앤탐스 무인카페 입점 제안 — 기기 구매비 0원, 보충·세척·수리 운영사 전담, 월 매출 10% 정산. 공간만 있으면 무료 상담.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="탐앤탐스 무인카페 기기 무료설치 안내">
+<meta property="og:description" content="공간은 있는데 카페 운영까지 부담이라면. 기기 구매비 0원, 보충·세척·수리까지 운영사가 맡습니다.">
+<meta property="og:url" content="https://pch6707.github.io/tomntoms/">
+<meta property="og:image" content="https://pch6707.github.io/tomntoms/photo1.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
+<style>
+  :root {
+    --forest: #133128;
+    --forest-deep: #0c221b;
+    --forest-soft: #1d4438;
+    --cream: #f7f3ea;
+    --cream-card: #ffffff;
+    --sand: #efe7d6;
+    --gold: #e2b46e;
+    --gold-deep: #c59347;
+    --ink: #1a2420;
+    --muted: #5b6862;
+    --line: rgba(19, 49, 40, 0.12);
+    --radius: 18px;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(155deg, var(--forest-deep) 0%, var(--forest) 65%, var(--forest-soft) 100%);
+    color: #fff;
+    padding: 40px 0 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 28px;
+    align-items: center;
+  }
+  @media (max-width: 720px) {
+    .hero { padding: 28px 0 32px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 22px; }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    background: rgba(226, 180, 110, 0.14);
+    border: 1px solid rgba(226, 180, 110, 0.35);
+    padding: 6px 12px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+
+  .hero h1 {
+    font-family: "Do Hyeon", "Pretendard", sans-serif;
+    font-size: clamp(28px, 4.4vw, 44px);
+    line-height: 1.2;
+    margin: 0 0 14px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--gold);
+  }
+  .hero-sub {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.86);
+    margin: 0 0 20px;
+  }
+  .hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  .hero-tags span {
+    font-size: 12.5px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 5px 11px;
+    border-radius: 999px;
+  }
+
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--gold);
+    color: var(--forest-deep);
+    font-weight: 800;
+    font-size: 16px;
+    padding: 15px 26px;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .cta-btn:hover { filter: brightness(1.04); }
+  .cta-btn:active { transform: scale(0.98); }
+  .cta-note {
+    margin-top: 10px;
+    font-size: 12.5px;
+    color: rgba(255, 255, 255, 0.72);
+  }
+
+  .hero-photo {
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    position: relative;
+  }
+  .hero-photo img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  .photo-cap {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    background: rgba(12, 34, 27, 0.84);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+
+  /* Sections */
+  section {
+    padding: 36px 0;
+  }
+  section + section {
+    border-top: 1px solid var(--line);
+  }
+  .sec-kicker {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--gold-deep);
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+  .sec-title {
+    font-size: clamp(21px, 3vw, 28px);
+    font-weight: 800;
+    color: var(--forest);
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .sec-desc {
+    font-size: 14.5px;
+    color: var(--muted);
+    margin: 0 0 22px;
+  }
+
+  /* Role split */
+  .split-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  @media (max-width: 680px) {
+    .split-grid { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--cream-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px;
+  }
+  .card.sand {
+    background: var(--sand);
+  }
+  .card h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    color: var(--forest);
+  }
+  .card .sub {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .check-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+  .check-list li {
+    font-size: 14.5px;
+    padding-left: 22px;
+    position: relative;
+  }
+  .check-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--forest);
+    font-weight: 800;
+  }
+
+  .highlight-strip {
+    margin-top: 14px;
+    background: #e5efe9;
+    color: var(--forest);
+    border-radius: 12px;
+    padding: 13px 16px;
+    font-size: 13.5px;
+    font-weight: 700;
+  }
+
+  /* Settlement dark card */
+  .dark-band {
+    background: var(--forest);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 26px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  @media (max-width: 720px) {
+    .dark-band { grid-template-columns: 1fr; padding: 22px; }
+  }
+  .big-pct {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    padding: 22px;
+  }
+  .big-pct .num {
+    font-size: 52px;
+    font-weight: 900;
+    color: var(--gold);
+    line-height: 1.05;
+    margin: 6px 0;
+  }
+  .big-pct p {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.76);
+  }
+  .bars {
+    display: grid;
+    gap: 14px;
+  }
+  .bar-row-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13.5px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .bar-row-top span:last-child { color: var(--gold); }
+  .bar-track {
+    height: 10px;
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    background: var(--gold);
+    border-radius: 999px;
+  }
+  .bar-note {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.68);
+    margin-top: 4px;
+  }
+
+  /* Places & Gallery */
+  .places-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  @media (max-width: 720px) {
+    .places-grid { grid-template-columns: 1fr; }
+  }
+  .place-card {
+    background: var(--cream-card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .place-card strong {
+    display: block;
+    font-size: 15.5px;
+    color: var(--forest);
+    margin-bottom: 5px;
+  }
+  .place-card p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 18px;
+  }
+  @media (max-width: 640px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+  }
+  .gallery-item {
+    background: var(--cream-card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .gallery-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+  .gallery-item .cap {
+    padding: 12px 14px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--forest);
+  }
+
+  /* Steps */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  @media (max-width: 720px) {
+    .steps-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .step-box {
+    background: var(--cream-card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .step-num {
+    font-size: 12px;
+    font-weight: 900;
+    color: var(--gold-deep);
+    margin-bottom: 4px;
+  }
+  .step-box strong {
+    display: block;
+    font-size: 15px;
+    color: var(--forest);
+    margin-bottom: 4px;
+  }
+  .step-box p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* Bottom CTA */
+  .final-cta {
+    background: var(--forest-deep);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    text-align: center;
+    margin: 12px 0 96px;
+  }
+  .final-cta h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+  }
+  .final-cta p {
+    margin: 0 0 18px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  .sticky-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(19, 49, 40, 0.96);
+    backdrop-filter: blur(8px);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    z-index: 20;
+  }
+  .sticky-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-text {
+    color: #fff;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+  .sticky-text small {
+    display: block;
+    font-size: 11.5px;
+    color: rgba(255, 255, 255, 0.72);
+    font-weight: 400;
+  }
+  .sticky-btn {
+    background: var(--gold);
+    color: var(--forest-deep);
+    font-weight: 800;
+    font-size: 14.5px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+
+  /* Reviews */
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .review-card {
+    background: var(--cream-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .review-thumbs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .review-thumbs img {
+    width: 68px;
+    height: 68px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+  }
+  .review-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--forest);
+    margin-bottom: 4px;
+  }
+  .review-star {
+    color: #f59e0b;
+    font-weight: 800;
+  }
+  .review-meta {
+    font-size: 12.5px;
+    color: var(--muted);
+    padding-left: 10px;
+    border-left: 2px solid rgba(19, 49, 40, 0.22);
+    margin-bottom: 12px;
+  }
+  .review-body {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.68;
+    color: var(--ink);
+  }
+  .review-body mark {
+    background: #fde68a;
+    color: inherit;
+    padding: 1px 4px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">TOM N TOMS COFFEE · 화이트스테이션</div>
+      <h1>공간은 있는데,<br><em>카페 운영까지 부담</em>이라면</h1>
+      <p class="hero-sub">탐앤탐스 원두를 쓰는 무인카페 입점 제안.<br>기기 구매비 부담 없이, 보충·세척·수리까지 운영사(스트레이트9)가 맡습니다.</p>
+      <div class="hero-tags">
+        <span>기기 구매비 0원</span>
+        <span>보충·세척·수리 전담</span>
+        <span>매출 10% 매월 정산</span>
+      </div>
+      <a class="cta-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeOoc_skd8Ypm9erFHpUjcnAgmdyVMVMm4rAtwItJQdxnPBiw/viewform" target="_blank" rel="noopener">무료 입점 상담 신청하기 →</a>
+      <div class="cta-note">※ 이름·나이·설치희망장소·연락처만 남기시면 설치 가능 여부부터 안내해 드립니다.</div>
+    </div>
+    <div class="hero-photo">
+      <img src="photo1.png" alt="탐앤탐스 화이트스테이션 무인카페 설치 예시">
+      <div class="photo-cap">로비·사무실 설치 예시 (화이트형)</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <div class="sec-kicker">01 / 역할과 비용</div>
+    <h2 class="sec-title">기기는 저희가, 공간은 파트너가</h2>
+    <p class="sec-desc">장비 구매비를 부담하지 않고 도입을 검토할 수 있습니다. (부스·설비 범위는 현장 실사 후 확정)</p>
+    <div class="split-grid">
+      <div class="card">
+        <h3>운영사 · 스트레이트9(주)</h3>
+        <div class="sub">기기 투자와 무인카페 운영 전담</div>
+        <ul class="check-list">
+          <li>무인카페 기기 구매·설치·소유</li>
+          <li>탐앤탐스 본사 로스팅 원두·컵 공급, 결제 시스템 운영</li>
+          <li>주 1회 정기 보충·세척·점검 및 고장 수리 대응</li>
+        </ul>
+      </div>
+      <div class="card sand">
+        <h3>공간 파트너</h3>
+        <div class="sub">설치 공간 제공과 현장 환경 준비</div>
+        <ul class="check-list">
+          <li>설치할 공간 제공 (공실 상가·로비·휴게실 등)</li>
+          <li>부스·하부장 등 현장 준비 비용</li>
+          <li>전기·수도 사용료 부담</li>
+        </ul>
+      </div>
+    </div>
+    <div class="highlight-strip">
+      아메리카노 2,500원 · 탐앤탐스 본사 관리 원두로 에스프레소 추출 및 정기 품질 관리
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-kicker">02 / 매출 정산</div>
+    <h2 class="sec-title">월 매출을 기준으로, 매월 정산합니다</h2>
+    <p class="sec-desc">정산 내역서를 제공하는 매출 연동형 입점 모델입니다.</p>
+    <div class="dark-band">
+      <div class="big-pct">
+        <div style="font-size:12.5px; color:rgba(255,255,255,0.75); font-weight:700;">공간 파트너 배분율</div>
+        <div class="num">10%</div>
+        <div style="font-size:16px; font-weight:700;">정산 기준 월 매출 × 10%</div>
+        <p>공과금 등을 빼기 전 정산금 기준이며, 부스 초기비와 현장 예상 매출을 함께 보고 회수기간을 검토합니다.</p>
+      </div>
+      <div class="bars">
+        <div>
+          <div class="bar-row-top"><span>월 매출 100만원 (하루 약 11잔)</span><span>월 정산 10만원</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:40%;"></div></div>
+        </div>
+        <div>
+          <div class="bar-row-top"><span>월 매출 150만원 (하루 약 17잔)</span><span>월 정산 15만원</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:60%;"></div></div>
+        </div>
+        <div>
+          <div class="bar-row-top"><span>월 매출 250만원 (하루 약 28잔)</span><span>월 정산 25만원</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:100%;"></div></div>
+        </div>
+        <div class="bar-note">가정: 평균 객단가 3,000원, 월 30일 기준 예시 (실적 보장 아님)</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-kicker">03 / 추천 공간 및 설치 예시</div>
+    <h2 class="sec-title">비어 있는 공간에, 한 잔의 쓰임을</h2>
+    <p class="sec-desc">카페를 새로 열지 않아도, 기다리고 쉬고 모이는 곳에 깔끔하게 들어갑니다.</p>
+    <div class="places-grid">
+      <div class="place-card">
+        <strong>공실 상가 · 건물 공용부</strong>
+        <p>공실 앞쪽이나 로비의 남는 면적을 방문객 커피 코너로 활용</p>
+      </div>
+      <div class="place-card">
+        <strong>기업 · 사내 직원 휴게공간</strong>
+        <p>점심·교대 시간에 직원이 밖으로 나가지 않고 이용하는 복지 공간</p>
+      </div>
+      <div class="place-card">
+        <strong>대형 식당 · 헬스장 · 스포츠</strong>
+        <p>대기 공간, 운동 후 휴게존, 볼링·스크린스포츠 라운지</p>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="photo1.png" alt="화이트 장비 설치 예시">
+        <div class="cap">화이트 장비 · 로비 및 사내 라운지</div>
+      </div>
+      <div class="gallery-item">
+        <img src="photo2.png" alt="블랙 부스 설치 예시">
+        <div class="cap">블랙 부스 · 상가 및 공용부 복도</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-kicker">04 / 실제 사례 · 후기</div>
+    <h2 class="sec-title">먼저 도입해 보신 파트너분들의 이야기</h2>
+    <p class="sec-desc">공실 상가, 사내 휴게공간, 운동시설 등 다양한 공간에서 부담 없이 운영하고 계십니다.</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-thumbs">
+          <img src="photo1.png" alt="공실 상가 화이트형 설치 사례">
+          <img src="photo2.png" alt="상가 입구 무인카페 설치 사례">
+        </div>
+        <div class="review-head">
+          <span>무인카페 입점</span>
+          <span class="review-star">★ 5.0</span>
+        </div>
+        <div class="review-meta">공실 상가 1층 · 화이트형 설치 · 월 매출 10% 정산</div>
+        <p class="review-body">상가가 몇 달째 비어 있어서 고민이었는데 <mark>기기 구매비 부담 없이</mark> 들어올 수 있어서 바로 현장 실사부터 받아봤어요 ㅎㅎ 부스 배치랑 전기 배선도 현장에서 꼼꼼히 봐주시고 <mark>보충이랑 세척을 매주 알아서 해주시니까</mark> 제가 따로 신경 쓸 게 없어서 좋네요!</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-thumbs">
+          <img src="photo2.png" alt="사내 휴게공간 블랙 부스 사례">
+        </div>
+        <div class="review-head">
+          <span>사내 휴게공간 도입</span>
+          <span class="review-star">★ 5.0</span>
+        </div>
+        <div class="review-meta">사무실 라운지 · 블랙 부스 · 직원 복지용</div>
+        <p class="review-body">직원들이 점심마다 밖에 커피 사러 나가는 걸 불편해해서 알아봤는데, <mark>탐앤탐스 원두라 맛 걱정이 없었고</mark> 아메리카노 2,500원이라 직원들 반응이 진짜 좋습니다. 계약 전에 <mark>추가 비용이나 역할 분담을 투명하게 설명</mark>해 주셔서 회사 내부 결재도 한 번에 통과했어요.</p>
+      </div>
+
+      <div class="review-card">
+        <div class="review-thumbs">
+          <img src="photo1.png" alt="운동시설 로비 설치 사례">
+        </div>
+        <div class="review-head">
+          <span>운동시설 · 로비 활용</span>
+          <span class="review-star">★ 5.0</span>
+        </div>
+        <div class="review-meta">헬스장 카운터 옆 유휴 공간 · 현장 실사 후 1대 입점</div>
+        <p class="review-body">카운터 옆 남는 공간이 늘 아까웠는데 상담 신청하고 바로 다음 날 연락 주셔서 진행이 빨랐어요~ <mark>고장이나 관리 부담이 전혀 없고</mark> 매달 정산 내역서도 깔끔하게 들어오니 <mark>공간만 내주고 부가수익</mark> 챙기는 느낌이라 완전 강추합니다!</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-kicker">05 / 진행 순서</div>
+    <h2 class="sec-title">계약부터가 아니라, 우리 공간에 맞는지부터</h2>
+    <p class="sec-desc">현장 여건을 먼저 확인하고 설치 가능 여부와 예상 조건을 안내해 드립니다.</p>
+    <div class="steps-grid">
+      <div class="step-box">
+        <div class="step-num">01</div>
+        <strong>공간 상담</strong>
+        <p>시설 유형·이용 인원·운영시간 확인</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">02</div>
+        <strong>현장 실사</strong>
+        <p>배치·전원·급배수·이동 동선 확인</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">03</div>
+        <strong>조건 확정</strong>
+        <p>대수·부스 견적·정산·관리 범위 협의</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">04</div>
+        <strong>설치·운영</strong>
+        <p>시운전 후 운영 개시·월 정산</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="final-cta">
+    <h2>우리 공간에 설치할 수 있을지 먼저 알아보세요</h2>
+    <p>상담만 진행될 뿐 어떠한 비용이나 결제도 발생하지 않습니다.</p>
+    <a class="cta-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeOoc_skd8Ypm9erFHpUjcnAgmdyVMVMm4rAtwItJQdxnPBiw/viewform" target="_blank" rel="noopener">무료 입점 상담 신청하기 →</a>
+  </div>
+</main>
+
+<div class="sticky-bar">
+  <div class="sticky-inner">
+    <div class="sticky-text">
+      탐앤탐스 무인카페 무료 설치 상담
+      <small>기기 구매비 0원 · 월 매출 10% 정산</small>
+    </div>
+    <a class="sticky-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeOoc_skd8Ypm9erFHpUjcnAgmdyVMVMm4rAtwItJQdxnPBiw/viewform" target="_blank" rel="noopener">상담 신청하기</a>
+  </div>
+</div>
+
+</body>
+</html>
