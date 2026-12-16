@@ -819,6 +819,717 @@
     text-align: center;
   }
 
+  /* ---------- Sample plan (기획서 샘플) ---------- */
+  .sp-doc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(16, 20, 31, 0.07);
+  }
+  .sp-doc-top {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(420px 220px at 92% 0%, rgba(239, 88, 48, 0.34), transparent 66%),
+      linear-gradient(150deg, var(--ink-deep) 0%, var(--ink-soft) 100%);
+    color: #fff;
+    padding: 22px 22px 20px;
+  }
+  .sp-doc-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: var(--amber);
+    background: rgba(244, 182, 63, 0.12);
+    border: 1px solid rgba(244, 182, 63, 0.36);
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+  }
+  .sp-doc-title {
+    font-family: "Do Hyeon", "Pretendard", sans-serif;
+    font-size: clamp(22px, 3.2vw, 29px);
+    line-height: 1.28;
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .sp-doc-title em { font-style: normal; color: var(--amber); }
+  .sp-doc-sub {
+    margin: 7px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.76);
+  }
+  .sp-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .sp-summary-cell {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    padding: 9px 11px;
+    min-width: 0;
+  }
+  .sp-summary-cell span {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.56);
+    letter-spacing: 0.02em;
+    margin-bottom: 2px;
+  }
+  .sp-summary-cell strong {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.42;
+  }
+  .sp-summary-cell strong.hl { color: var(--amber); }
+  @media (max-width: 620px) {
+    .sp-doc-top { padding: 18px 16px 16px; }
+    .sp-summary { grid-template-columns: 1fr 1fr; }
+  }
+  .sp-body { padding: 22px; }
+  @media (max-width: 560px) { .sp-body { padding: 16px; } }
+
+  .sp-label {
+    display: inline-flex;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    color: var(--coral-deep);
+    background: var(--rose-soft);
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+  }
+  .sp-intent {
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 16px;
+    align-items: start;
+  }
+  @media (max-width: 720px) { .sp-intent { grid-template-columns: 1fr; } }
+  .sp-intent h4 {
+    margin: 0 0 8px;
+    font-size: clamp(17px, 2.3vw, 20px);
+    font-weight: 800;
+    line-height: 1.42;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .sp-intent h4 em { font-style: normal; color: var(--coral-deep); }
+  .sp-intent p {
+    margin: 0 0 8px;
+    font-size: 13.5px;
+    line-height: 1.68;
+    color: var(--muted);
+  }
+  .sp-intent p b { color: var(--ink); font-weight: 700; }
+  .sp-points {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+  }
+  .sp-points li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  .sp-points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--coral);
+  }
+  .sp-target-card {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 15px 16px;
+  }
+  .sp-target-card h5 {
+    margin: 0 0 10px;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+  .sp-target-row {
+    padding: 8px 0;
+    border-top: 1px dashed rgba(16, 20, 31, 0.14);
+  }
+  .sp-target-row:first-of-type { border-top: 0; padding-top: 0; }
+  .sp-target-row span {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 800;
+    color: var(--coral-deep);
+    letter-spacing: 0.03em;
+    margin-bottom: 2px;
+  }
+  .sp-target-row p {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+
+  .sp-tabs {
+    display: flex;
+    gap: 6px;
+    margin: 20px 0 14px;
+    padding: 5px;
+    background: var(--cream);
+    border-radius: 12px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .sp-tabs::-webkit-scrollbar { display: none; }
+  .sp-tab {
+    flex: 1 0 auto;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--muted);
+    padding: 10px 14px;
+    border-radius: 9px;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .sp-tab:hover { color: var(--ink); }
+  .sp-tab.is-active {
+    background: var(--ink);
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(16, 20, 31, 0.18);
+  }
+  .sp-tab:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
+  .sp-panel { animation: spFade 0.22s ease; }
+  .sp-panel[hidden] { display: none; }
+  @keyframes spFade {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .sp-panel { animation: none; } }
+
+  .sp-details {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background: #fff;
+  }
+  .sp-details summary {
+    cursor: pointer;
+    padding: 12px 14px;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--ink);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .sp-details summary::-webkit-details-marker { display: none; }
+  .sp-details summary span { font-weight: 600; color: var(--muted); font-size: 11.5px; }
+  .sp-details summary::after { content: "+"; font-size: 16px; font-weight: 800; color: var(--coral-deep); }
+  .sp-details[open] summary::after { content: "−"; }
+  .sp-details-body { padding: 0 14px 12px; }
+  .sp-hooks {
+    list-style: none;
+    margin: 0 0 8px;
+    padding: 0;
+    display: grid;
+    gap: 5px;
+    counter-reset: hk;
+  }
+  .sp-hooks li {
+    counter-increment: hk;
+    position: relative;
+    padding: 7px 10px 7px 30px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--muted);
+    background: var(--cream);
+  }
+  .sp-hooks li::before {
+    content: counter(hk);
+    position: absolute;
+    left: 9px;
+    top: 8px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgba(16, 20, 31, 0.12);
+    color: var(--ink);
+    font-size: 9.5px;
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .sp-hooks li.is-picked { background: var(--rose-soft); color: var(--ink); font-weight: 700; }
+  .sp-hooks li.is-picked::before { background: var(--coral); color: #fff; }
+  .sp-hooks li em { font-style: normal; font-weight: 800; font-size: 10.5px; color: var(--coral-deep); margin-left: 6px; }
+  .sp-details-body > p { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.6; }
+
+  .sp-hook {
+    background: linear-gradient(150deg, var(--ink-deep) 0%, var(--ink-soft) 100%);
+    color: #fff;
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+  }
+  .sp-hook-kicker {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--amber);
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+  }
+  .sp-hook-quote {
+    font-family: "Do Hyeon", "Pretendard", sans-serif;
+    font-size: clamp(22px, 3.6vw, 28px);
+    line-height: 1.32;
+    margin: 0 0 10px;
+    font-weight: 400;
+  }
+  .sp-hook-quote mark {
+    background: var(--amber);
+    color: var(--ink-deep);
+    padding: 0 4px;
+    border-radius: 4px;
+  }
+  .sp-hook-why {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  .sp-tl { display: grid; gap: 10px; }
+  .sp-shot {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 16px 14px;
+    background: #fff;
+    border-left: 4px solid var(--coral);
+  }
+  .sp-shot.is-problem { border-left-color: #c98a12; }
+  .sp-shot.is-criteria { border-left-color: var(--mint); }
+  .sp-shot.is-cta { border-left-color: var(--ink); }
+  .sp-shot-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .sp-time {
+    font-size: 11.5px;
+    font-weight: 900;
+    color: #fff;
+    background: var(--coral);
+    padding: 3px 9px;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+  }
+  .is-problem .sp-time { background: #b9790a; }
+  .is-criteria .sp-time { background: var(--mint); }
+  .is-cta .sp-time { background: var(--ink); }
+  .sp-shot-name { font-size: 14px; font-weight: 800; color: var(--ink); }
+  .sp-shot-dur { margin-left: auto; font-size: 11.5px; color: var(--muted); font-weight: 600; }
+  .sp-shot-rows { display: grid; gap: 8px; }
+  .sp-srow {
+    display: grid;
+    grid-template-columns: 54px 1fr;
+    gap: 10px;
+    align-items: start;
+  }
+  .sp-srow-lbl {
+    font-size: 11px;
+    font-weight: 800;
+    color: var(--muted);
+    background: var(--cream);
+    border-radius: 6px;
+    padding: 4px 0;
+    text-align: center;
+    margin-top: 1px;
+    letter-spacing: 0.02em;
+  }
+  .sp-dialogue { font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.66; }
+  .sp-caps { display: flex; flex-wrap: wrap; gap: 6px; }
+  .sp-cap {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 4px 9px;
+    line-height: 1.45;
+  }
+  .sp-screen { font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  .sp-screen b { color: var(--ink); font-weight: 700; }
+  @media (max-width: 480px) {
+    .sp-srow { grid-template-columns: 1fr; gap: 3px; }
+    .sp-srow-lbl { width: fit-content; padding: 2px 8px; }
+    .sp-shot-dur { margin-left: 0; width: 100%; }
+  }
+  .sp-check-strip {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .sp-check-strip span {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #0b5c43;
+    background: var(--mint-soft);
+    border-radius: 999px;
+    padding: 5px 10px;
+  }
+  .sp-check-strip span::before { content: "✓ "; font-weight: 900; }
+
+  .sp-mini-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .sp-mini-stats div {
+    background: var(--cream);
+    border-radius: 12px;
+    padding: 12px 8px;
+    text-align: center;
+  }
+  .sp-mini-stats span {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .sp-mini-stats strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 900;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+  @media (max-width: 380px) { .sp-mini-stats strong { font-size: 12px; } }
+  .sp-tip-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  @media (max-width: 600px) { .sp-tip-grid { grid-template-columns: 1fr; } }
+  .sp-tip {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 13px 14px;
+  }
+  .sp-tip h5 {
+    margin: 0 0 6px;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .sp-tip h5 .n {
+    display: inline-flex;
+    width: 20px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    background: var(--rose-soft);
+    color: var(--coral-deep);
+    font-size: 10.5px;
+    font-weight: 900;
+    flex: none;
+  }
+  .sp-tip p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.62; }
+  .sp-cut-list { display: grid; gap: 8px; }
+  .sp-cut {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+    align-items: start;
+  }
+  .sp-cut-no {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--ink);
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 900;
+    line-height: 1.15;
+    text-align: center;
+  }
+  .sp-cut-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+    margin-bottom: 3px;
+  }
+  .sp-cut-top strong { font-size: 13px; font-weight: 800; color: var(--ink); }
+  .sp-cut-top span { font-size: 11px; font-weight: 700; color: var(--muted); }
+  .sp-cut-line { margin: 0 0 3px; font-size: 13px; font-weight: 600; color: var(--ink); line-height: 1.55; }
+  .sp-cut-point { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.55; }
+  @media (max-width: 420px) {
+    .sp-cut { grid-template-columns: 1fr; gap: 8px; }
+    .sp-cut-no { width: auto; height: auto; padding: 4px 10px; }
+  }
+  .sp-total {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 12px;
+    flex-wrap: wrap;
+    background: var(--mint-soft);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #0b5c43;
+  }
+  .sp-total span { font-weight: 600; font-size: 12px; opacity: 0.85; }
+  .sp-notes {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 6px;
+  }
+  .sp-notes li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 12.5px;
+    line-height: 1.62;
+    color: var(--muted);
+  }
+  .sp-notes li::before {
+    content: "·";
+    position: absolute;
+    left: 4px;
+    top: -2px;
+    font-weight: 900;
+    color: var(--coral);
+    font-size: 16px;
+  }
+  .sp-notes li b { color: var(--ink); font-weight: 700; }
+  .sp-warn {
+    margin-top: 12px;
+    background: var(--rose-soft);
+    border: 1px solid rgba(239, 88, 48, 0.22);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .sp-warn h5 { margin: 0 0 8px; font-size: 13px; font-weight: 800; color: var(--coral-deep); }
+  .sp-warn ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+  .sp-warn li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: #6b3223;
+  }
+  .sp-warn li::before {
+    content: "✕";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 800;
+    color: var(--coral-deep);
+  }
+
+  .sp-spec-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  @media (max-width: 560px) { .sp-spec-grid { grid-template-columns: 1fr; } }
+  .sp-spec {
+    background: var(--cream);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .sp-spec span {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 800;
+    color: var(--coral-deep);
+    letter-spacing: 0.03em;
+    margin-bottom: 2px;
+  }
+  .sp-spec strong { display: block; font-size: 12.5px; font-weight: 700; color: var(--ink); line-height: 1.5; }
+  .sp-kv { display: grid; }
+  .sp-kv-row {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 10px;
+    padding: 9px 0;
+    border-top: 1px solid var(--line);
+    align-items: start;
+  }
+  .sp-kv-row:last-child { border-bottom: 1px solid var(--line); }
+  .sp-kv-row .k { font-size: 11.5px; font-weight: 800; color: var(--ink); padding-top: 2px; }
+  .sp-kv-row .v { font-size: 12.5px; color: var(--muted); line-height: 1.62; }
+  .sp-kv-row .v b { color: var(--ink); font-weight: 700; }
+  @media (max-width: 480px) {
+    .sp-kv-row { grid-template-columns: 1fr; gap: 3px; }
+  }
+  .sp-ban {
+    margin-top: 14px;
+    border: 1px solid rgba(239, 88, 48, 0.24);
+    background: linear-gradient(180deg, #fff7f3 0%, #fff 100%);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .sp-ban-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 4px;
+  }
+  .sp-ban-head h5 { margin: 0; font-size: 14px; font-weight: 800; color: var(--coral-deep); }
+  .sp-ok-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10.5px;
+    font-weight: 800;
+    color: #0b5c43;
+    background: var(--mint-soft);
+    border-radius: 999px;
+    padding: 3px 8px;
+  }
+  .sp-ban > p { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+  .sp-ban-list { display: grid; gap: 6px; }
+  .sp-ban-row {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) auto minmax(0, 1.3fr);
+    gap: 8px;
+    align-items: center;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    line-height: 1.5;
+  }
+  .sp-ban-row .no {
+    color: var(--coral-deep);
+    font-weight: 700;
+    text-decoration: line-through;
+    text-decoration-color: rgba(211, 70, 31, 0.45);
+  }
+  .sp-ban-row .arrow { color: var(--muted); font-weight: 800; font-size: 11px; }
+  .sp-ban-row .yes { color: var(--ink); font-weight: 700; }
+  @media (max-width: 560px) {
+    .sp-ban-row { grid-template-columns: 1fr; gap: 2px; }
+    .sp-ban-row .arrow { display: none; }
+    .sp-ban-row .yes::before { content: "→ "; color: var(--muted); }
+  }
+  .sp-ban .sp-fine {
+    margin: 10px 0 0;
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .sp-caption {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .sp-caption-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 11.5px;
+    font-weight: 800;
+    color: var(--coral-deep);
+    margin-bottom: 10px;
+  }
+  .sp-caption-head span:last-child { color: var(--muted); font-weight: 700; }
+  .sp-caption-body {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+  .sp-hashtags {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(16, 20, 31, 0.16);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #1d5fa6;
+    line-height: 1.7;
+    word-break: break-all;
+  }
+  .sp-footnote {
+    margin: 12px 0 0;
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .step-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--coral-deep);
+    border-bottom: 1px solid rgba(211, 70, 31, 0.4);
+  }
+  .step-link:hover { color: var(--ink); border-color: var(--ink); }
+
   /* Sticky bar */
   .sticky-bar {
     position: fixed;
@@ -1097,7 +1808,7 @@
       <div class="step-box">
         <div class="step-num">02</div>
         <strong>맞춤 대본·촬영 가이드 전달</strong>
-        <p>레퍼런스 3편 분석, 기획서 1장(첫 3초 후킹 5안, 30초 대본, CTA), 질문 3개와 3분 촬영 동선을 보내드립니다.</p>
+        <p>레퍼런스 3편 분석, 기획서 1장(첫 3초 후킹 5안, 30초 대본, CTA), 질문 3개와 3분 촬영 동선을 보내드립니다.<br><a class="step-link" href="#sample">실제 기획서 샘플 보기 ↓</a></p>
         <div class="who">저희 담당</div>
       </div>
       <div class="step-box">
@@ -1115,8 +1826,358 @@
     </div>
   </section>
 
+  <section id="sample">
+    <div class="sec-kicker">04 / 실제 제공 기획서 샘플</div>
+    <h2 class="sec-title">기획서는 이렇게 나옵니다 — 치과 · 임플란트 편</h2>
+    <p class="sec-desc">상담 후 받아 보시는 기획서 1장을 그대로 공개합니다. <strong>첫 3초 후킹부터 35초 대본, 원장님 3분 촬영 가이드, 편집 지시서, 인스타 캡션까지</strong> 한 장에 담겼습니다. 아래 탭을 눌러 확인해 보세요.</p>
+
+    <div class="sp-doc">
+      <div class="sp-doc-top">
+        <div class="sp-doc-kicker">SAMPLE 기획서 · 실제 제공 양식</div>
+        <h3 class="sp-doc-title">치과 · 임플란트 편</h3>
+        <p class="sp-doc-sub">"가격보다 먼저 볼 기준 2가지" · 릴스 1편 · 35초</p>
+        <div class="sp-summary">
+          <div class="sp-summary-cell"><span>업종 · 주제</span><strong>치과 · 임플란트</strong></div>
+          <div class="sp-summary-cell"><span>타겟</span><strong>40~60대 · 견적 비교 중 이탈 직전</strong></div>
+          <div class="sp-summary-cell"><span>목표</span><strong>신규 환자 상담 예약 (프로필 링크)</strong></div>
+          <div class="sp-summary-cell"><span>형식</span><strong>9:16 세로 · 35초 · 자막 포함</strong></div>
+          <div class="sp-summary-cell"><span>핵심 메시지</span><strong class="hl">가격보다 먼저 볼 기준 2가지</strong></div>
+          <div class="sp-summary-cell"><span>원장님 촬영</span><strong>4컷 · 총 3분</strong></div>
+        </div>
+      </div>
+
+      <div class="sp-body">
+        <div class="sp-intent">
+          <div>
+            <span class="sp-label">기획 의도 &amp; 타겟</span>
+            <h4>임플란트 가격만 비교하다 상담을 미룬 40~60대에게, <em>가격보다 먼저 볼 기준 2가지</em></h4>
+            <p>임플란트는 한 번에 큰 비용이 드는 치료라, "얼마예요?"만 묻다가 결정을 미루는 분이 많습니다. 이번 편은 가격을 부르지 않습니다. 대신 상담 전에 확인해야 할 기준 두 가지를 원장님 입으로 직접 설명하게 해, "이 병원은 가격보다 기준을 먼저 말하는구나"라는 신뢰를 만들고 프로필 링크 상담으로 연결합니다.</p>
+            <ul class="sp-points">
+              <li>이번 편의 메시지는 딱 하나 — 가격보다 먼저 볼 기준 2가지</li>
+              <li>후킹은 질문형: "임플란트 견적, 가격만 비교하셨죠?"</li>
+              <li>가격·최저가·타 치과 비교·효과 보장 표현은 처음부터 쓰지 않습니다</li>
+              <li>영상 끝의 행동은 하나만 — 프로필 링크로 상담 신청</li>
+            </ul>
+          </div>
+          <aside class="sp-target-card">
+            <h5>타겟 &amp; 목표 한눈에</h5>
+            <div class="sp-target-row">
+              <span>누구에게</span>
+              <p>임플란트 상담 전 가격표만 비교하다 결정을 미룬 40~60대</p>
+            </div>
+            <div class="sp-target-row">
+              <span>지금 상태</span>
+              <p>"싸게 잘하는 곳"보다 "믿고 맡길 기준"을 찾고 있음</p>
+            </div>
+            <div class="sp-target-row">
+              <span>이번 편 목표</span>
+              <p>프로필 링크 상담 신청 (신규 환자 유입)</p>
+            </div>
+            <div class="sp-target-row">
+              <span>규제 안전장치</span>
+              <p>금지 표현 0건 · 최종 문구 원장님 승인 후 확정</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="sp-tabs" role="tablist" aria-label="샘플 기획서 상세 보기">
+          <button type="button" class="sp-tab is-active" id="sp-tab-script" role="tab" aria-selected="true" aria-controls="sp-panel-script">35초 대본</button>
+          <button type="button" class="sp-tab" id="sp-tab-shoot" role="tab" aria-selected="false" aria-controls="sp-panel-shoot" tabindex="-1">3분 촬영 가이드</button>
+          <button type="button" class="sp-tab" id="sp-tab-edit" role="tab" aria-selected="false" aria-controls="sp-panel-edit" tabindex="-1">편집 지시서</button>
+          <button type="button" class="sp-tab" id="sp-tab-caption" role="tab" aria-selected="false" aria-controls="sp-panel-caption" tabindex="-1">캡션·해시태그</button>
+        </div>
+
+        <div class="sp-panel" id="sp-panel-script" role="tabpanel" aria-labelledby="sp-tab-script">
+          <details class="sp-details">
+            <summary>첫 3초 후킹 5안 중 고른 1안 <span>펼쳐 보기</span></summary>
+            <div class="sp-details-body">
+              <ol class="sp-hooks">
+                <li class="is-picked">"임플란트 견적, 가격만 비교하셨죠?"<em>선택 · 질문형</em></li>
+                <li>"임플란트 상담 가서 꼭 물어야 할 두 가지"</li>
+                <li>"같은 임플란트인데 견적이 다른 이유"</li>
+                <li>"임플란트, 상담 전에 이 두 가지만 확인하세요"</li>
+                <li>"3년 뒤를 생각하면 임플란트 기준이 달라집니다"</li>
+              </ol>
+              <p>선택 기준: 40~60대가 스크롤을 멈추는 질문형 중에서, 첫 문장에 '가격'을 넣어 검색 의도를 바로 받아내는 안을 골랐습니다. 인사·자기소개 없이 질문으로 바로 시작합니다.</p>
+            </div>
+          </details>
+
+          <div class="sp-hook">
+            <div class="sp-hook-kicker">0~3초 · 첫 3초 후킹 (질문형)</div>
+            <p class="sp-hook-quote">"임플란트 견적,<br><mark>가격만 비교</mark>하셨죠?"</p>
+            <p class="sp-hook-why">왜 멈추나 — 내 이야기 같아서. 첫 문장에 '가격'을 넣고, 자막과 대사를 똑같이 화면 중앙에 3초 띄웁니다. 소리 없이 봐도 후킹이 전달됩니다.</p>
+          </div>
+
+          <div class="sp-tl">
+            <article class="sp-shot">
+              <div class="sp-shot-head">
+                <span class="sp-time">0~3초</span>
+                <span class="sp-shot-name">훅 · 질문형</span>
+                <span class="sp-shot-dur">자막 중앙 큰 글자 3초 고정</span>
+              </div>
+              <div class="sp-shot-rows">
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">대사</span>
+                  <div class="sp-dialogue">"임플란트 견적, 가격만 비교하셨죠?"</div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">자막</span>
+                  <div class="sp-caps"><span class="sp-cap">임플란트 견적,</span><span class="sp-cap">가격만 비교하셨죠?</span></div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">화면</span>
+                  <div class="sp-screen">진료실 책상, 원장님 정면 클로즈업. 카메라 렌즈를 보며 질문만 바로 던집니다. 인사·자기소개 없음. 손에 든 견적서는 화면 아래쪽에 살짝만 보이게.</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="sp-shot is-problem">
+              <div class="sp-shot-head">
+                <span class="sp-time">3~15초</span>
+                <span class="sp-shot-name">문제 제기 · 가격표에 빠진 것</span>
+                <span class="sp-shot-dur">12초</span>
+              </div>
+              <div class="sp-shot-rows">
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">대사</span>
+                  <div class="sp-dialogue">"같은 임플란트라도 병원마다 받는 견적이 다릅니다. 그런데 그 가격표에 무엇이 포함됐는지 보면, 이야기가 달라집니다. 검사비가 따로인지, 다시 치료해야 할 때 비용이 또 드는지—여기서 상담의 첫인상이 갈립니다."</div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">자막</span>
+                  <div class="sp-caps">
+                    <span class="sp-cap">같은 임플란트,</span>
+                    <span class="sp-cap">병원마다 다른 견적</span>
+                    <span class="sp-cap">가격표에 빠진 게 있습니다</span>
+                    <span class="sp-cap">검사비 따로?</span>
+                    <span class="sp-cap">재치료비 따로?</span>
+                  </div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">화면</span>
+                  <div class="sp-screen">상반신 미디엄샷. 손으로 견적서 항목을 짚는 동작. 중간에 <b>견적서 체크 항목 자료 화면(B롤) 2.5초</b>를 끼워 넣고, 다시 원장님에게 돌아옵니다.</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="sp-shot is-criteria">
+              <div class="sp-shot-head">
+                <span class="sp-time">15~28초</span>
+                <span class="sp-shot-name">원장님 기준 설명 · 기준 2가지</span>
+                <span class="sp-shot-dur">13초</span>
+              </div>
+              <div class="sp-shot-rows">
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">대사</span>
+                  <div class="sp-dialogue">"그래서 상담하실 때 가격보다 먼저 두 가지를 확인해 보세요. 첫째, 검사와 사후 관리가 비용에 포함돼 있는지. 둘째, 다시 치료해야 할 때 어떻게 하는지. 이 두 가지만 먼저 물어보셔도, 상담이 훨씬 수월해집니다."</div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">자막</span>
+                  <div class="sp-caps">
+                    <span class="sp-cap">가격보다 먼저,</span>
+                    <span class="sp-cap">기준 2가지</span>
+                    <span class="sp-cap">1. 검사·사후관리 포함 여부</span>
+                    <span class="sp-cap">2. 재치료 때 어떻게 하는지</span>
+                    <span class="sp-cap">이 두 개면 충분합니다</span>
+                  </div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">화면</span>
+                  <div class="sp-screen">손가락으로 하나, 둘을 세며 설명. 중간에 <b>진료실 모니터(치료 계획 화면) B롤 2.5초</b>를 넣고 원장님 클로즈업으로 복귀합니다.</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="sp-shot is-cta">
+              <div class="sp-shot-head">
+                <span class="sp-time">28~35초</span>
+                <span class="sp-shot-name">CTA · 프로필 링크 상담</span>
+                <span class="sp-shot-dur">7초</span>
+              </div>
+              <div class="sp-shot-rows">
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">대사</span>
+                  <div class="sp-dialogue">"상담 전에 이 두 가지만 기억하세요. 궁금한 점은 프로필 링크로 상담 신청해 주시면, 차근차근 안내드리겠습니다."</div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">자막</span>
+                  <div class="sp-caps">
+                    <span class="sp-cap">상담 전 이 두 가지만</span>
+                    <span class="sp-cap">프로필 링크 → 상담 신청</span>
+                    <span class="sp-cap">차근차근 안내드립니다</span>
+                  </div>
+                </div>
+                <div class="sp-srow">
+                  <span class="sp-srow-lbl">화면</span>
+                  <div class="sp-screen">원장님 정면, 차분한 미소. 화면 아래에 '프로필 링크 · 상담 신청' 배지를 3초 고정. 마지막 1초는 원장님 옆에 치과 로고·상호(○○치과)를 작게 고정합니다.</div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="sp-check-strip">
+            <span>첫 3초 자막 = 대사</span>
+            <span>35초 안에 메시지 1개</span>
+            <span>금지 표현 0건</span>
+            <span>'프로필 링크' 1회만</span>
+          </div>
+        </div>
+
+        <div class="sp-panel" id="sp-panel-shoot" role="tabpanel" aria-labelledby="sp-tab-shoot" hidden>
+          <div class="sp-mini-stats">
+            <div><span>촬영 장소</span><strong>진료실 책상</strong></div>
+            <div><span>구도</span><strong>세로 · 눈높이</strong></div>
+            <div><span>촬영</span><strong>4컷 · 3분</strong></div>
+          </div>
+
+          <div class="sp-tip-grid">
+            <div class="sp-tip">
+              <h5><span class="n">1</span> 촬영 장소 · 진료실 책상</h5>
+              <p>얼굴 정면에 창문이 오게 앉습니다(역광 금지). 책상 위 서류·모니터는 치우고 치과 로고 소품 1개만 남깁니다. 평소 진료복 그대로, 과한 조명이나 배경은 오히려 광고처럼 보입니다.</p>
+            </div>
+            <div class="sp-tip">
+              <h5><span class="n">2</span> 스마트폰 세로 고정 · 눈높이 구도</h5>
+              <p>세로(9:16)로 고정하고 삼각대나 책 받침 위에 세웁니다. 카메라를 눈높이에 맞추고 상반신이 화면의 2/3를 차지하게. 4K 또는 1080p 30fps, 이어폰 마이크가 있으면 사용합니다.</p>
+            </div>
+          </div>
+
+          <div class="sp-cut-list">
+            <div class="sp-cut">
+              <div class="sp-cut-no">컷 1</div>
+              <div>
+                <div class="sp-cut-top"><strong>0~3초 · 훅</strong><span>20초씩 2~3회 반복</span></div>
+                <p class="sp-cut-line">"임플란트 견적, 가격만 비교하셨죠?"</p>
+                <p class="sp-cut-point">정면 클로즈업 · 카메라 렌즈 응시 · 인사 없이 바로 질문</p>
+              </div>
+            </div>
+            <div class="sp-cut">
+              <div class="sp-cut-no">컷 2</div>
+              <div>
+                <div class="sp-cut-top"><strong>3~15초 · 문제 제기</strong><span>약 50초씩 2회</span></div>
+                <p class="sp-cut-line">"같은 임플란트라도 병원마다 받는 견적이 다릅니다…"</p>
+                <p class="sp-cut-point">상반신 미디엄샷 · 견적서 항목을 손으로 짚는 동작</p>
+              </div>
+            </div>
+            <div class="sp-cut">
+              <div class="sp-cut-no">컷 3</div>
+              <div>
+                <div class="sp-cut-top"><strong>15~28초 · 기준 설명</strong><span>약 50초씩 2회</span></div>
+                <p class="sp-cut-line">"그래서 상담하실 때 가격보다 먼저 두 가지를 확인해 보세요…"</p>
+                <p class="sp-cut-point">손가락으로 하나·둘을 세는 동작 · 차분한 속도</p>
+              </div>
+            </div>
+            <div class="sp-cut">
+              <div class="sp-cut-no">컷 4</div>
+              <div>
+                <div class="sp-cut-top"><strong>28~35초 · CTA</strong><span>약 30초씩 2회</span></div>
+                <p class="sp-cut-line">"상담 전에 이 두 가지만 기억하세요…"</p>
+                <p class="sp-cut-point">정면 · 차분한 미소 · 문장 끝을 살짝 내려 마무리</p>
+              </div>
+            </div>
+          </div>
+          <div class="sp-total">세팅 1분 + 촬영 2분 = 총 3분 <span>NG는 지우지 말고 이어서 찍으면 편집에서 고릅니다</span></div>
+
+          <ul class="sp-notes">
+            <li>대본은 외우지 말고 <b>한 문장씩 끊어서</b> 말합니다. 질문과 답을 한 번 더 찍어 두면 컷 선택지가 두 배가 됩니다.</li>
+            <li>눈은 휴대폰 화면이 아니라 <b>카메라 렌즈</b>를 봅니다. 말은 평소보다 10% 천천히.</li>
+            <li>촬영본은 편집하지 말고 원본 그대로 카카오톡이나 드라이브 링크로 보내주세요. 파일명 예: ○○치과_임플란트01_원본.mp4</li>
+          </ul>
+
+          <div class="sp-warn">
+            <h5>촬영하며 절대 하지 말 것</h5>
+            <ul>
+              <li>환자 차트·사진·모니터에 이름이 보이게 찍기 (개인정보)</li>
+              <li>전후 사진, 환자 후기, 가격·특정 제품명 언급</li>
+              <li>"최고", "100%", "무조건" 같은 표현</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sp-panel" id="sp-panel-edit" role="tabpanel" aria-labelledby="sp-tab-edit" hidden>
+          <div class="sp-spec-grid">
+            <div class="sp-spec"><span>출력 규격</span><strong>9:16 세로 · 1080×1920 · MP4(H.264) · 30fps</strong></div>
+            <div class="sp-spec"><span>길이</span><strong>35초 (±1초) · 자막 포함본 + 무자막본 각 1개</strong></div>
+            <div class="sp-spec"><span>커버·원본</span><strong>커버 이미지 1장(1080×1920) · 프로젝트 원본 파일</strong></div>
+            <div class="sp-spec"><span>파일명</span><strong>○○치과_임플란트01_YYYYMMDD_v1.mp4</strong></div>
+          </div>
+
+          <div class="sp-kv">
+            <div class="sp-kv-row">
+              <span class="k">자막 폰트</span>
+              <div class="v"><b>신뢰형 고딕(Pretendard Bold 계열)</b>, 흰색 + 얇은 그림자. 이모지·형광 효과 금지.</div>
+            </div>
+            <div class="sp-kv-row">
+              <span class="k">자막 규칙</span>
+              <div class="v"><b>1줄 12자 내외</b>, 한 화면 최대 2줄. 첫 3초 문장은 화면 중앙 큰 글자로 3초 유지. 강조는 핵심 명사 1~2개만 앰버(#f4b63f).</div>
+            </div>
+            <div class="sp-kv-row">
+              <span class="k">컷 전환</span>
+              <div class="v"><b>2.5초 간격</b> 전환(35초 기준 약 14컷). 말이 끊기는 구간은 점프컷. B롤 2곳(견적서 체크 항목, 진료실 모니터) 각 2.5초.</div>
+            </div>
+            <div class="sp-kv-row">
+              <span class="k">BGM·효과음</span>
+              <div class="v"><b>차분한 피아노·로파이</b>, 상업용 라이선스 음원만. 목소리 대비 -18dB. 효과음은 전환 2곳만.</div>
+            </div>
+            <div class="sp-kv-row">
+              <span class="k">색보정·안전영역</span>
+              <div class="v">피부톤 기준으로 가볍게, 과한 필터 금지. 인스타 UI에 가려지는 <b>상단 250px·하단 400px</b>는 비우고 자막·로고를 배치.</div>
+            </div>
+            <div class="sp-kv-row">
+              <span class="k">수정·전달</span>
+              <div class="v">1차본 후 <b>수정 2회 포함</b>. 수정 요청은 "00초 자막 문구" 형식으로 시간과 함께. 편집자와 광고주는 직접 연결하지 않고 저희 검수 후 전달합니다.</div>
+            </div>
+          </div>
+
+          <div class="sp-ban">
+            <div class="sp-ban-head">
+              <h5>의료광고 심의 금지표현 사전 제외 확인</h5>
+              <span class="sp-ok-chip">✓ 금지 표현 0건 확인</span>
+            </div>
+            <p>대본·자막·캡션 전체에서 아래 표현은 쓰지 않습니다. 비슷한 뜻이어도 정보성 문장으로 바꿔 넣었습니다.</p>
+            <div class="sp-ban-list">
+              <div class="sp-ban-row"><span class="no">100% 성공</span><span class="arrow">→</span><span class="yes">검사·사후관리 포함 여부를 확인하세요</span></div>
+              <div class="sp-ban-row"><span class="no">최저가</span><span class="arrow">→</span><span class="yes">병원마다 비용 포함 범위가 다릅니다</span></div>
+              <div class="sp-ban-row"><span class="no">타 치과 비교</span><span class="arrow">→</span><span class="yes">가격표에 무엇이 포함됐는지 보세요</span></div>
+              <div class="sp-ban-row"><span class="no">최고 · 유일 · 1등</span><span class="arrow">→</span><span class="yes">확인 가능한 사실만 (경력·장비·과정)</span></div>
+              <div class="sp-ban-row"><span class="no">부작용 없음 · 평생 보장</span><span class="arrow">→</span><span class="yes">치료 후 관리 방법을 안내합니다</span></div>
+              <div class="sp-ban-row"><span class="no">환자 후기 · 전후 사진</span><span class="arrow">→</span><span class="yes">기준 설명 정보성 구성으로 대체</span></div>
+            </div>
+            <p class="sp-fine">최종 문구는 원장님 승인 후 확정하며, 의료광고 사전심의·광고 규정 준수 책임은 의료기관에 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="sp-panel" id="sp-panel-caption" role="tabpanel" aria-labelledby="sp-tab-caption" hidden>
+          <div class="sp-caption">
+            <div class="sp-caption-head">
+              <span>업로드용 인스타 캡션 초안</span>
+              <span>○○치과 · 릴스 1편</span>
+            </div>
+            <p class="sp-caption-body">
+              임플란트, 가격만 비교하고 계셨나요?<br>
+              같은 임플란트라도 병원마다 가격표에 포함된 범위가 다릅니다.<br>
+              상담 전에 꼭 확인할 기준 두 가지를 정리했습니다.<br><br>
+              ① 검사와 사후관리가 비용에 포함돼 있는지<br>
+              ② 다시 치료해야 할 때 비용은 어떻게 되는지<br><br>
+              두 가지만 먼저 물어보셔도 상담이 훨씬 수월해집니다.<br>
+              저장해 두었다가 상담 가실 때 그대로 물어보세요.<br><br>
+              더 궁금한 점은 프로필 링크로 상담 신청해 주세요.
+            </p>
+            <div class="sp-hashtags">#임플란트 #치과 #임플란트상담 #치과상담 #잇몸관리 #강서구치과 #○○치과 #치아건강 #치과정보</div>
+          </div>
+
+          <ul class="sp-notes">
+            <li>본문에 링크를 붙이지 않고 <b>"프로필 링크" 한 번만</b> 말합니다. 프로필에는 상담 신청 폼을 연결합니다.</li>
+            <li>해시태그는 업종·상담·지역 키워드 <b>8~10개</b>. 지역명과 ○○치과는 실제 상호·지역으로 바꿔 넣습니다.</li>
+            <li>가격·전화번호·후기·전후 사진은 캡션에도 넣지 않습니다.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <p class="sp-footnote">※ 위 내용은 실제 제공 양식을 보여드리기 위해 ○○치과 사례를 가정해 만든 샘플 기획서입니다. 상호·지역·원장님 질문 답변에 맞춰 매 편 새로 씁니다.</p>
+  </section>
+
   <section id="pricing">
-    <div class="sec-kicker">04 / 투명한 단가표</div>
+    <div class="sec-kicker">05 / 투명한 단가표</div>
     <h2 class="sec-title">필요한 만큼만, 숨은 비용 없이</h2>
     <p class="sec-desc">모든 금액은 공급가이며 <strong>부가세 별도</strong>입니다. 세금계산서를 발행합니다.</p>
     <div class="price-grid">
@@ -1189,7 +2250,7 @@
   </section>
 
   <section id="compliance">
-    <div class="sec-kicker">05 / 의료광고·전문직 광고 사전 검수</div>
+    <div class="sec-kicker">06 / 의료광고·전문직 광고 사전 검수</div>
     <h2 class="sec-title">눈에 띄는 표현보다, 걸리지 않는 표현이 오래 갑니다</h2>
     <p class="sec-desc">치과·성형외과 릴스는 의료광고 사전심의 대상이고, 변호사·세무사·회계사는 각 협회 광고 규정의 제한을 받습니다.<br>저희는 기획 단계에서부터 규정에 걸릴 표현을 먼저 걸러냅니다.</p>
     <div class="comp-grid">
@@ -1215,7 +2276,7 @@
   </section>
 
   <section id="fit">
-    <div class="sec-kicker">06 / 이런 곳에 맞습니다</div>
+    <div class="sec-kicker">07 / 이런 곳에 맞습니다</div>
     <h2 class="sec-title">모든 곳에 맞는 상품은 아닙니다</h2>
     <p class="sec-desc">솔직하게, 이런 병원·사무소에 맞고 이런 경우에는 권하지 않습니다.</p>
     <div class="fit-grid">
@@ -1241,7 +2302,7 @@
   </section>
 
   <section id="faq">
-    <div class="sec-kicker">07 / 자주 묻는 질문</div>
+    <div class="sec-kicker">08 / 자주 묻는 질문</div>
     <h2 class="sec-title">신청 전에 가장 많이 물어보시는 4가지</h2>
     <p class="sec-desc">촬영 부담, 수정 횟수, 세금계산서, 결과 보장 여부를 솔직하게 정리했습니다.</p>
     <div class="faq-list">
@@ -1347,6 +2408,41 @@
   });
   count.addEventListener("input", update);
   update();
+})();
+</script>
+
+<script>
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".sp-tab"));
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".sp-panel"));
+  if (!tabs.length || !panels.length) return;
+
+  function activate(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.classList.toggle("is-active", on);
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.setAttribute("tabindex", on ? "0" : "-1");
+      var panel = document.getElementById(t.getAttribute("aria-controls"));
+      if (panel) panel.hidden = !on;
+    });
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { activate(tab); });
+    tab.addEventListener("keydown", function (e) {
+      var next = -1;
+      if (e.key === "ArrowRight") next = (i + 1) % tabs.length;
+      else if (e.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === "Home") next = 0;
+      else if (e.key === "End") next = tabs.length - 1;
+      if (next >= 0) {
+        e.preventDefault();
+        activate(tabs[next]);
+        tabs[next].focus();
+      }
+    });
+  });
 })();
 </script>
 
