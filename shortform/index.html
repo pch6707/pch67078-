@@ -765,6 +765,12 @@
   .fit-card.no h3 { color: var(--muted); }
   .fit-card.yes { border-top: 3px solid var(--mint); }
   .fit-card.no { border-top: 3px solid #b8bfcd; }
+  .fit-card.no .check-list li::before { content: "✕"; color: #8a94a8; }
+  @media (max-width: 400px) {
+    .roi-stats { gap: 5px; }
+    .roi-stat { padding: 8px 4px; }
+    .roi-stat .val { font-size: 14px; }
+  }
 
   /* FAQ */
   .faq-list { display: grid; gap: 10px; }
