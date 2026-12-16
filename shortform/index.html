@@ -1027,6 +1027,10 @@
     box-shadow: 0 4px 12px rgba(16, 20, 31, 0.18);
   }
   .sp-tab:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
+  @media (max-width: 560px) {
+    .sp-tabs { flex-wrap: wrap; overflow-x: visible; }
+    .sp-tab { flex: 1 1 calc(50% - 3px); padding: 10px 6px; font-size: 12.5px; }
+  }
   .sp-panel { animation: spFade 0.22s ease; }
   .sp-panel[hidden] { display: none; }
   @keyframes spFade {
