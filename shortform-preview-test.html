@@ -22,7 +22,14 @@
   frame.style.height = h + "px";
   frame.src = "shortform/?v=" + Date.now();
   frame.addEventListener("load", function () {
-    setTimeout(function () { window.scrollTo(0, y); }, 300);
+    setTimeout(function () {
+      var tabIndex = parseInt(q.get("tab") || "-1", 10);
+      if (tabIndex >= 0) {
+        var tabs = frame.contentDocument.querySelectorAll(".sp-tab");
+        if (tabs[tabIndex]) tabs[tabIndex].click();
+      }
+      window.scrollTo(0, y);
+    }, 300);
   });
 })();
 </script>
